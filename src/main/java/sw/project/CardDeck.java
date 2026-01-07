@@ -4,36 +4,97 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
-public class CardDeck
-{
+/**
+ * Represents a deck of Tarot cards capable of storing, retrieving, and
+ * randomly drawing cards for Tarot readings.
+ *
+ * <p>The deck contains a fixed collection of {@link Card} objects, each with
+ * a name and ASCII art representation. Cards can be accessed individually or
+ * drawn in random sets for reading purposes.</p>
+ *
+ */
+public class CardDeck {
+    /**
+     * The collection of cards in this deck.
+     * This list is initialized in the constructor and remains constant
+     * throughout the deck's lifetime.
+     */
     private final List<Card> cards;
 
+    /**
+     * Returns the card at the specified position in this deck.
+     *
+     * @param index the index of the card to return (0-based)
+     */
 
-    public Card getCard(int index){
+    public Card getCard(int index) {
         return cards.get(index);
     }
 
-    public List<Card> pullNRandomCards (int n) {
+    /**
+     * Returns the number of cards currently in this deck.
+     */
+    public int getDeckSize() {
+        return cards.size();
+    }
+
+    /**
+     * Draws {@code n} random cards from the deck without replacement.
+     * Each drawn card will have its orientation randomly set to either
+     * upright or reversed.
+     *
+     * <p><b>Important:</b> This method ensures no duplicate cards are drawn
+     * in the same pull.</p>
+     *
+     * <p>If {@code n} exceeds the number of cards in the deck, the method
+     * will only return as many cards as are available.</p>
+     *
+     */
+
+    public List<Card> pullNRandomCards(int n) {
+        if (n < 0) {
+            throw new IllegalArgumentException("Number of cards to pull cannot be negative: " + n);
+        }
+
         List<Card> cardList = new ArrayList<>();
         Random r = new Random();
 
-        for (int i = 0; i < n; i ++){
-            Card randCard = cards.get
-                    (r.nextInt(cards.size()));
-            while (cardList.contains(randCard)){
-                randCard = cards.get
-                        (r.nextInt(cards.size()));
-            }
+        // Limit n to the actual number of available cards
+        int cardsToDraw = Math.min(n, cards.size());
+
+        for (int i = 0; i < cardsToDraw; i++) {
+            Card randCard;
+            // Keep picking random cards until we find one not already selected
+            do {
+                randCard = cards.get(r.nextInt(cards.size()));
+            } while (cardList.contains(randCard));
+
+            // Set random orientation and add to result list
             randCard.setOrientation();
-            cardList.add(randCard); // get random card from the list of cards
+            cardList.add(randCard);
         }
 
         return cardList;
-    };
+    }
 
-
+    /**
+     * Constructs a new Tarot deck with a predefined set of cards.
+     *
+     * <p>The deck is initialized with sample Tarot cards, each containing
+     * a name and ASCII art representation. In a complete implementation,
+     * this would contain all 78 cards of a standard Tarot deck.</p>
+     *
+     * <p>The current implementation includes placeholder cards for
+     * demonstration purposes only.</p>
+     *
+     * @see Card
+     */
     public CardDeck() {
         cards = new ArrayList<>();
+
+        // Note: In a real implementation, consider loading cards from a file
+        // or external resource for maintainability
+
         cards.add(new Card("The Fool", """
                 .-------------------.
                 |         0  *  *{  |
@@ -57,79 +118,20 @@ public class CardDeck
                 `-------------------´
                 """));
 
-        cards.add(new Card("The Fool2", """
-                .-------------------.
-                |         0  *  *{  |
-                |             *  *`~|
-                |       /P  *   *  *|
-                |      / ###~8     *|
-                |     / (^_^)       |
-                |    /  /   \\    *  |
-                |  E/==/\\*-*/\\===3  |
-                |       /   \\       |
-                |      /~~~~~\\      |
-                |       (/(/   /\\_;\\|
-                |     ;\\|| \\\\~/     |
-                | ;\\~/  ||  \\\\      |
-                |/     od   o/      |
-                |                   |
-                |            U(`e`)U|
-                |              m m  |
-                |-------------------|
-                |      The Fool     |
-                `-------------------´
+        // Additional cards would follow here
+        // In practice, all 78 Tarot cards should be included
+
+        cards.add(new Card("The Magician", """
+                [ASCII art for The Magician]
                 """));
 
-        cards.add(new Card("The Fool3", """
-                .-------------------.
-                |         0  *  *{  |
-                |             *  *`~|
-                |       /P  *   *  *|
-                |      / ###~8     *|
-                |     / (^_^)       |
-                |    /  /   \\    *  |
-                |  E/==/\\*-*/\\===3  |
-                |       /   \\       |
-                |      /~~~~~\\      |
-                |       (/(/   /\\_;\\|
-                |     ;\\|| \\\\~/     |
-                | ;\\~/  ||  \\\\      |
-                |/     od   o/      |
-                |                   |
-                |            U(`e`)U|
-                |              m m  |
-                |-------------------|
-                |      The Fool     |
-                `-------------------´
+        cards.add(new Card("The High Priestess", """
+                [ASCII art for The High Priestess]
                 """));
 
-        cards.add(new Card("The Fool4", """
-                .-------------------.
-                |         0  *  *{  |
-                |             *  *`~|
-                |       /P  *   *  *|
-                |      / ###~8     *|
-                |     / (^_^)       |
-                |    /  /   \\    *  |
-                |  E/==/\\*-*/\\===3  |
-                |       /   \\       |
-                |      /~~~~~\\      |
-                |       (/(/   /\\_;\\|
-                |     ;\\|| \\\\~/     |
-                | ;\\~/  ||  \\\\      |
-                |/     od   o/      |
-                |                   |
-                |            U(`e`)U|
-                |              m m  |
-                |-------------------|
-                |      The Fool     |
-                `-------------------´
+        cards.add(new Card("The Empress", """
+                [ASCII art for The Empress]
                 """));
-
     }
-
-
-
-
 
 }
