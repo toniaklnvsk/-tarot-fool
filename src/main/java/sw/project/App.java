@@ -1,5 +1,7 @@
 package sw.project;
 
+import java.util.List;
+
 /**
  * Hello world!
  *
@@ -8,30 +10,12 @@ public class App
 {
     public static void main( String[] args )
     {
+        CardDeck testDeck = new CardDeck();
+        List<Card> pulledCards =  testDeck.pullNRandomCards(2);
+        for (Card card : pulledCards){
+            System.out.println(card.getName() + " " +card.getOrientation());
+        }
 
-        String testCard = """
-            .-------------------.
-            |         0  *  *{  |
-            |             *  *`~|
-            |       /P  *   *  *|
-            |      / ###~8     *|
-            |     / (^_^)       |
-            |    /  /   \\    *  |
-            |  E/==/\\*-*/\\===3  |
-            |       /   \\       |
-            |      /~~~~~\\      |
-            |       (/(/   /\\_;\\|
-            |     ;\\|| \\\\~/     |
-            | ;\\~/  ||  \\\\      |
-            |/     od   o/      |
-            |                   |
-            |            U(`e`)U|
-            |              m m  |
-            |-------------------|
-            |      The Fool     |
-            `-------------------´
-            """;
 
-        System.out.println( testCard );
     }
 }
