@@ -1,6 +1,6 @@
 package sw.project;
 
-enum CardOrientation {
+public enum CardOrientation {
     UP,
     DOWN,
 }
