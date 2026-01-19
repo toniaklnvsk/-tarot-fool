@@ -74,7 +74,7 @@ public class Card {
      * and 1 represents {@link CardOrientation#DOWN}.</p>
      *
      * <p><b>Note:</b> If called multiple times, the orientation will be overwritten
-     * each time with a new random value.</p>
+     * each time with a new random valu.</p>
      *
      */
 
