@@ -14,7 +14,7 @@ import java.util.Random;
 
 public class Card {
 
-    /** The name of the Tarot card (e.g., "The Fool", "The Magician"). */
+    /** The name of the Tarot card (e.g., "The Fool", "The Magician") */
     private final String name;
 
     /** ASCII art representation of the card. */
