@@ -529,6 +529,30 @@ public class CardDeck {
                 \\`-------------------´
                 """,
                 "Hope, healing, renewal, and faith in the future."));
+
+        cards.add(new Card("The Moon", """
+                .-------------------.
+                |        XVIII      |
+                |                   |
+                |      \\\\\\.' \\\\\\ './    |
+                |     ~/    }  \\\\\\~   |
+                |    -|     )´ω\\`|-  |
+                |     ~\\\\\\    }  /~   |
+                |      /\\`. /_.´\\\\\\    |
+                |       *   *   *   |
+                |   Ƹ̵̡Ӝ̵̨̄Ʒ   *   *     |
+                |       *   *  Ƹ̵̡Ӝ̵̨̄Ʒ  |
+                |     ʕ·_·ʔ         |
+                |     (o o)         |
+                |         =^･ｪ･^=   |
+                |  U^ｪ^U   (m m)    |
+                |  (m m)            |
+                |       ᘛ⁐̤ᕐᐷ        |
+                |-------------------|
+                |     The Moon      |
+                \\`-------------------´
+                """,
+                "Illusion, uncertainty, intuition, and hidden fears coming to the surface."));
     }
 
 }
