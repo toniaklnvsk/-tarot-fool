@@ -481,6 +481,30 @@ public class CardDeck {
                 \\`-------------------´
                 """,
                 "Temptation, unhealthy attachments, addiction, and feeling trapped by desires."));
+
+        cards.add(new Card("The Tower", """
+                .-------------------.
+                |        XVI     /__|
+                |    <*^       /__´ |
+                |   <^ ( (   /_´   .|
+                |     (_)) /´    .  |
+                |      |     )  .  .|
+                |  .   |    (_). .  |
+                | .    |  (  |      |
+                |.     | (_) |      |
+                | . \\\\\\/ |     |      |
+                |.  /  |     |\\\\\\/    |
+                | -/\\\\\\  |     | \\\\\\    |
+                | O    |     | /\\\\\\-  |
+                |  .   |     |   O  |
+                |     /\\\\\\  /\\\\\\ |      |
+                |    /\\\\\\/\\\\\\/\\\\\\/\\\\\\/\\\\\\     |
+                |   /\\\\\\/\\\\\\/\\\\\\/\\\\\\/\\\\\\/\\\\\\    |
+                |-------------------|
+                |     The Tower     |
+                \\`-------------------´
+                """,
+                "Sudden change, chaos, revelation, and the collapse of false structures."));
     }
 
 }
