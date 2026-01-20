@@ -15,6 +15,7 @@ public class App
         for (Card card : pulledCards){
             System.out.println(card.getName() + " " +card.getOrientation() + "\n" + card.getImage());
             System.out.println("Meaning: " + card.getMeaning());
+            System.out.println("--------------------------------------------------\n");
         }
 
 
