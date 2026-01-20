@@ -433,6 +433,30 @@ public class CardDeck {
                 \\`-------------------´
                 """,
                 "Transformation, endings that lead to new beginnings, and profound change."));
+
+        cards.add(new Card("Temperance", """
+                .-------------------.
+                |        XIV        |
+                |        ___        |
+                |     A (   ) A     |
+                |   /'-\\\\@@@@@/-'\\\\\\   |
+                |  /   @(-_-)@   \\\\\\  |
+                | /   w/\\\\\\___/\\\\w   \\\\\\ |
+                |/  w/|   △   |\\\\w  \\\\\\|
+                | w/ w|    ( )|w \\\\w |
+                |/ w  |( )  \\\\\\E| \\\\w \\\\\\|
+                |w/   |3/   |     \\\\w|
+                |      |    |   ❀   |
+                |^*^*^ |    | ❀     |
+                |      |    |     ❀ |
+                |      /     \\\\\\      |
+                |     /~~~~~~~\\\\\\     |
+                |                   |
+                |-------------------|
+                |    Temperance     |
+                \\`-------------------´
+                """,
+                "Balance, moderation, harmony, and finding the middle path."));
     }
 
 }
