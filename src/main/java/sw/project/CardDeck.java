@@ -361,6 +361,30 @@ public class CardDeck {
                 \\`-------------------´
                 """,
                 "Change, cycles of fate, luck, and turning points beyond your control."));
+
+        cards.add(new Card("Justice", """
+                 .-------------------.
+                 |  |      XI        |
+                 |  |                |
+                 |  |                |
+                 |  |    ^*^*^       |
+                 |  |    (-ω-)       |
+                 |  +   /\\\\\\___/\\\\\\__    |
+                 |  E--/  |  |   \\\\\\   |
+                 |  \\\\\\)    |  |  (3   |
+                 |   \\\\\\    |  | .-+-. |
+                 |    \\\\\\__/  /  A   A |
+                 |     |  \\\\\\ | (_) (_)|
+                 |     |   \\\\\\|   |    |
+                 |     /        \\\\\\    |
+                 |    /          \\\\\\   |
+                 |    ~~~~~~~~~~~~   |
+                 |                   |
+                 |-------------------|
+                 |      Justice      |
+                 \\`-------------------´
+                """,
+                "Fairness, truth, responsibility, and the consequences of your actions."));
     }
 
 }
