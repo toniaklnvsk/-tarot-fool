@@ -553,6 +553,30 @@ public class CardDeck {
                 \\`-------------------´
                 """,
                 "Illusion, uncertainty, intuition, and hidden fears coming to the surface."));
+
+        cards.add(new Card("The Sun", """
+                .-------------------.
+                |        XIX        |
+                | *  *.       .*  * |
+                |*  */    \\\\\\ * *|
+                |* * .  ʘ   ʘ  . *  |
+                |*  *\\\\\\    /* * |
+                | *  *\\`-.....-´* o|
+                |  *  *  *  *   //( |
+                |*   *   *   * //  )|
+                |   *    *    //(  (|
+                |  *  ~___~  //  )_)|
+                | *   (◠◡◠) //     |
+                |*╰/\\\\\\╯@/\\\\\\_/|  |
+                |_\\\\\\ _ /@   @/  |
+                | ~~/ d/  @( o o|   |
+                |  (     @  |/ /    |
+                |  \\\\\\   ('')    |
+                |-------------------|
+                |      The Sun      |
+                \\`-------------------´
+                """,
+                "Joy, success, vitality, and clarity after darkness."));
     }
 
 }
