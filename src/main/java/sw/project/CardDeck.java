@@ -141,6 +141,7 @@ public class CardDeck {
                 |                   |
                 |-------------------|
                 |   The Magician    |
+                `-------------------´
                 """));
 
         cards.add(new Card("The High Priestess", """
