@@ -116,7 +116,8 @@ public class CardDeck {
                 |-------------------|
                 |      The Fool     |
                 `-------------------´
-                """));
+                """,
+                "A new beginning, adventure, and limitless potential."));
 
         // Additional cards would follow here
         // In practice, all 78 Tarot cards should be included
@@ -142,7 +143,8 @@ public class CardDeck {
                 |-------------------|
                 |   The Magician    |
                 `-------------------´
-                """));
+                """,
+                "Manifestation, skill, and using your talents to achieve goals."));
 
         cards.add(new Card("The High Priestess", """
                 .-------------------.
@@ -165,7 +167,8 @@ public class CardDeck {
                 |-------------------|
                 |The High Priestess |
                 `-------------------´
-                """));
+                """,
+                "Intuition, inner wisdom, and secrets waiting to be revealed."));
 
         cards.add(new Card("The Empress", """
                 .-------------------.
@@ -188,7 +191,8 @@ public class CardDeck {
                 |-------------------|
                 |    The Empress    |
                 `-------------------´
-                """));
+                """,
+                "Creativity, nurturing, and abundance in life."));
 
         cards.add(new Card("The Emperor", """
                 .-------------------.
@@ -211,7 +215,9 @@ public class CardDeck {
                 |-------------------|
                 |    The Emperor    |
                 `-------------------´
-                """));
+                """,
+                "Structure, stability, and taking control of your life."));
+
         cards.add(new Card("The Hierophant", """
                 .-------------------.
                 |         V         |
@@ -233,7 +239,9 @@ public class CardDeck {
                 |-------------------|
                 |   The Hierophant  |
                 `-------------------´
-                """ ));
+                """,
+                "Tradition, guidance, spiritual wisdom, and learning from a mentor."));
+
         cards.add(new Card("The Lovers", """
                 .-------------------.
                 |         VI        |
@@ -255,7 +263,9 @@ public class CardDeck {
                 |-------------------|
                 |    The Lovers     |
                 `-------------------´
-                """));
+                """,
+                "Love, harmony, relationships, and meaningful choices."));
+
         cards.add(new Card("The Chariot", """
                 .-------------------.
                 |        VII        |
@@ -277,7 +287,9 @@ public class CardDeck {
                 |-------------------|
                 |    The Chariot    |
                 `-------------------´
-                """));
+                """,
+                "Determination, willpower, victory, and overcoming obstacles."));
+
         cards.add(new Card("Strength", """
                 .-------------------.
                 |        VIII       |
@@ -299,7 +311,8 @@ public class CardDeck {
                 |-------------------|
                 |     Strength      |
                 `-------------------´
-                """));
+                """,
+                "Courage, inner strength, patience, and self-control."));
     }
 
 }
