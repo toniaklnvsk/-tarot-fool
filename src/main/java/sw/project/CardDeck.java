@@ -505,6 +505,30 @@ public class CardDeck {
                 \\`-------------------´
                 """,
                 "Sudden change, chaos, revelation, and the collapse of false structures."));
+
+        cards.add(new Card("The Star", """
+                .-------------------.
+                |        XVII       |
+                |  *             *  |
+                |       \\\\\\>/\\\\\\</      |
+                | *    <=<  >=>   * |
+                |       /v\\\\\\/v\\\\\\ *    |
+                |    *   ___        |
+                |       (･ω･)___    |
+                | *    //( ( \\\\\\-\\\\\\\\   |
+                |     //  \\\\\\.  \\\\\\ \\\\\\\\  |
+                |   _// .--\\\\\\ / ) >D |
+                |  ( )  | /-/ /b ~  |
+                |~~~A~~~||~ |_/  ~  |
+                |   ~  c_d ~~    ~  |
+                |   ~      ~~~   ~  |
+                |        ~~~    ~~~ |
+                |                   |
+                |-------------------|
+                |     The Star      |
+                \\`-------------------´
+                """,
+                "Hope, healing, renewal, and faith in the future."));
     }
 
 }
