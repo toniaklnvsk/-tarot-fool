@@ -409,6 +409,30 @@ public class CardDeck {
                 \\`-------------------´
                 """,
                 "Letting go, sacrifice, patience, and seeing things from a new perspective."));
+
+        cards.add(new Card("Death", """
+                .-------------------.
+                |       XIII        |
+                |           ______  |
+                | ~.___    // ✿  |  |
+                |  (X.x)  // ✿ ✿ |  |
+                | / |||  //~~~~~~|  |
+                | |   \\\\\\_//          |
+                | |  \\\\\\__3 @@@@/\\\\\\@^  |
+                |_(  |--@@@    o |  |
+                |  \\\\\\ \\\\\\  \\`,   /\\\\\\| |  |
+                |   \\\\\\ \\\\\\  \\`,.)  (.|  |
+                |____||   )/        |
+                |    |_> \\\\\\\\         |
+                |      \\\\\\ /\\\\\\\\        |
+                |      //  \\\\\\\\       |
+                |      || D/        |
+                |      ||           |
+                |-------------------|
+                |      Death        |
+                \\`-------------------´
+                """,
+                "Transformation, endings that lead to new beginnings, and profound change."));
     }
 
 }
