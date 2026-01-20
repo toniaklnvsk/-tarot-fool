@@ -601,6 +601,30 @@ public class CardDeck {
                 \\`-------------------´
                 """,
                 "Awakening, self-reflection, accountability, and a call to a higher purpose."));
+
+        cards.add(new Card("The World", """
+                .-------------------.
+                |        XXI        |
+                |(¬_¬ )        (･Θ･)|
+                |     .o     o.     |
+                |   .o         o.   |
+                | .o     %%%%    o. |
+                | o   ~%%(-.-)    o |
+                | .      /   \\\\\\    . |
+                | o   * /(   )\\\\\\ * o |
+                | .   |// )  (\\\\\\\\| . |
+                | o   d/ (  \\\\\\ )\\\\b o |
+                | .   *   \\\\\\  \\\\\\| * . |
+                | o       /| |    o |
+                | .       |/\\\\\\|    . |
+                |  o      b  b   o  |
+                |   \\`o . . . . o´   |
+                |(ˆ(oo)ˆ)    (´(ｴ)ˋ)|
+                |-------------------|
+                |     The World     |
+                \\`-------------------´
+                """,
+                "Completion, fulfillment, achievement, and the end of a major journey."));
     }
 
 }
