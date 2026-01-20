@@ -625,6 +625,30 @@ public class CardDeck {
                 \\`-------------------´
                 """,
                 "Completion, fulfillment, achievement, and the end of a major journey."));
+
+        cards.add(new Card("Ace of Wands", """
+                .-------------------.
+                |     *  *          |
+                |      *( ) *       |
+                |     * | }/        |
+                |     * | |   *     |
+                |      \\\\\\{ |   __.   |
+                |       | | .( _).  |
+                |    *  | / ( ( _)  |
+                |  *    || * \\\\\\ __ ).|
+                |      _|p.   (_  _)|
+                |     ( |\\\\\\ \\\\\\   (  ))|
+                |     (\\\\\\_d  )--/ __)|
+                |     (\\\\\\_d____(_)   |
+                |     (\\\\\\_d ._(_  )./|
+                |       || (__ _)_) |
+                |       **   (__)   |
+                |                   |
+                |-------------------|
+                |    Ace of Wands   |
+                \\`-------------------´
+                """,
+                "Inspiration, creativity, new opportunities, and the spark of action."));
     }
 
 }
