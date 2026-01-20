@@ -122,10 +122,31 @@ public class CardDeck {
         // In practice, all 78 Tarot cards should be included
 
         cards.add(new Card("The Magician", """
-                [ASCII art for The Magician]
+                .-------------------.
+                       |;´*\\`:´✿  I ´;\\`;✿:\\`:|
+                       |✿ |_             .;|
+                       |✿ E \\\\\\   (X)       ✿|
+                       |; |\\\\\\ \\\\\\  ___       :|
+                       |  * \\\\\\)\\\\\\(◕‿◕)      ;|
+                       |    |  |__|\\\\\\      .|
+                       |    |  |  | \\\\\\      |
+                       |    |  |  |  \\\\\\     |
+                       |   \\\\\\_/ |~~|  (\\\\\\    |
+                       |    o  |  |  | q   |
+                       |(☆ )|------+ |     |
+                       |===========* |     |
+                       |_______/.✿,. |     |
+                       |✿.   ||.:;:;.:.,✿,.|
+                       |:.;✿;.,.✿:;..✿..;::|
+                       |                   |
+                       |-------------------|
+                       |   The Magician    |
+                       \\`-------------------´
+                
                 """));
 
         cards.add(new Card("The High Priestess", """
+                
                 [ASCII art for The High Priestess]
                 """));
 
