@@ -385,6 +385,30 @@ public class CardDeck {
                  \\`-------------------´
                 """,
                 "Fairness, truth, responsibility, and the consequences of your actions."));
+
+        cards.add(new Card("The Hanged Man", """
+                .-------------------.
+                |        XII        |
+                |--------| |o-------|
+                |@~      | /|     ~@|
+                |~       | ||      ~|
+                |        | ||       |
+                |   .------||-o     |
+                |    \\\\\\ \\\\\\--/_|       |
+                |     \\\\\\/\\\\\\/  \\\\\\       |
+                |      \\\\\\    /       |
+                |      |    |       |
+                |   /--/    \\\\\\--\\\\\\    |
+                |   \\\\\\___/--\\\\\\___/    |
+                |     .´(◕ ◕)\\`.     |
+                |     ;  ###  ;     |
+                |      \\`.| |.´      |
+                |                   |
+                |-------------------|
+                |  The Hanged Man   |
+                \\`-------------------´
+                """,
+                "Letting go, sacrifice, patience, and seeing things from a new perspective."));
     }
 
 }
