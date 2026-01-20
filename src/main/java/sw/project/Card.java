@@ -65,28 +65,14 @@ public class Card {
         return cardOrientation;
     }
 
+
     /**
      * Randomly sets the orientation of this card to either upright or reversed.
-     * Each orientation has a 50% probability of being selected.
-     *
-     * <p>This method uses {@link Random#nextInt(int)} with a bound of 2 to
-     * generate a random integer (0 or 1), where 0 represents {@link CardOrientation#UP}
-     * and 1 represents {@link CardOrientation#DOWN}.</p>
-     *
-     * <p><b>Note:</b> If called multiple times, the orientation will be overwritten
-     * each time with a new random value.</p>
      *
      */
 
     public void setOrientation() {
-        Random r = new Random();
-        int orientation = r.nextInt(2); // Generates 0 or 1
-
-        if (orientation == 0) {
-            cardOrientation = CardOrientation.UP;
-        } else {
-            cardOrientation = CardOrientation.DOWN;
-        }
+       cardOrientation = CardOrientation.getRandomOrientation();
     }
 
 }
