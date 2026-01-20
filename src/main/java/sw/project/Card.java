@@ -23,6 +23,9 @@ public class Card {
     /** Current orientation of the card (upright or reversed). */
     private CardOrientation cardOrientation;
 
+    /** Single meaning of the card, displayed when drawn. */
+    private final String meaning;
+
     /**
      * Constructs a new Card with the specified name and image.
      * The card orientation is initially {@code null} and must be set
@@ -32,9 +35,10 @@ public class Card {
      * @param image the ASCII art representation of the card, must not be {@code null}
      */
 
-    public Card(String name, String image) {
+    public Card(String name, String image, String meaning) {
         this.name = name;
         this.image = image;
+        this.meaning = meaning;
     }
 
     /**
@@ -75,4 +79,8 @@ public class Card {
        cardOrientation = CardOrientation.getRandomOrientation();
     }
 
+    /**Returns the meaning of the card. */
+    public String getMeaning() {
+        return meaning;
+    }
 }
