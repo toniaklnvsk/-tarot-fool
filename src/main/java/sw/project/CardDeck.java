@@ -147,7 +147,7 @@ public class CardDeck {
         cards.add(new Card("The High Priestess", """
                 .-------------------.
                 |        II         |
-                | \\\\\\^/  *     *   \\\\\\△/|
+                | \\\\\\^/  *     *   \\\\\\^/|
                 |  ^     *     ^  ^|
                 |   | * {( )} * |   |
                 |   |   )---(   |   |
