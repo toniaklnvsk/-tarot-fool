@@ -649,6 +649,30 @@ public class CardDeck {
                 \\`-------------------´
                 """,
                 "Inspiration, creativity, new opportunities, and the spark of action."));
+
+        cards.add(new Card("Three of Wands", """
+                .-------------------.
+                |        III        |
+                |                *  |
+                |   *            |  |
+                |   |          * |  |
+                |   |    __    | |  |
+                |   |   (  )   | |  |
+                |   |   /==L___|_|  |
+                |   |  / \\\\\\ \\\\\\___|_3  |
+                |   | /   \\\\\\ \\\\\\| | |  |
+                |   | |    \\\\\\_| | |  |
+                |   | |      | | |  |
+                |   | ||     | | |  |
+                |   | || | | / | |  |
+                |   | \\\\\\| | ||  | |  |
+                |   |  |_L_L/  | *  |
+                |   *    d b   |    |
+                |              *    |
+                |                   |
+                \\`-------------------´
+                """,
+                "Expansion, long-term planning, progress, and looking toward future possibilities."));
     }
 
 }
