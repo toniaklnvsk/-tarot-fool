@@ -95,7 +95,7 @@ public class CardDeck {
         // Note: In a real implementation, consider loading cards from a file
         // or external resource for maintainability
 
-        //fertig
+        //schreibt fertig, wenn die Karte fertig ist xD
         cards.add(new Card("The Fool", """
                 .-------------------.
                 |         0  *  *{  |
@@ -112,13 +112,14 @@ public class CardDeck {
                 | ;\\~/  ||  \\\\      |
                 |/     od   o/      |
                 |                   |
-                |            U(`e`)U|
-                |              m m  |
+                |      U(`e`)U      |
+                |        m m        |
                 |-------------------|
                 |      The Fool     |
                 `-------------------´
                 """,
                 "A new beginning, adventure, and limitless potential."));
+        //fertig!!
 
         // Additional cards would follow here
         // In practice, all 78 Tarot cards should be included
@@ -151,20 +152,20 @@ public class CardDeck {
         cards.add(new Card("The High Priestess", """
                 .-------------------.
                 |        II         |
-                | \\\\\\^/  *     *   \\\\\\^/|
-                |  ^     *     ^  ^|
+                | \\ ^/ *    *   \\\\^/|
+                |  ^     *     ^  ^ |
                 |   | * {( )} * |   |
                 |   |   )---(   |   |
                 |   |   (^-^)   |   |
-                |   |* /|\\\\\\ /|\\\\\\ *|   |
-                | B | / |-+-| \\\\\\ | J |
+                | |* /|\\\\\\ /|\\ *|   |
+                | B | / |-+-|\\\\\\| J |
                 |   | | |   | | |   |
                 |   | | |   | | |   |
                 |   |*|_|___|_|*|   |
-                |   | (  \\\\\\    ) -.  |
-                |   |  \\\\\\  \\\\\\  /  ) \\\\\\ |
-                |   |  /   \\\\\\ \\\\\\  } / |
-                |   | /~~~~~\\\\\\~\\\\\\´-´  |
+                |   | (  \\\\\\  ) -.  |
+                |   |\\\\\\  \\\\\\  /)\\\\\\|
+                |   |  /\\\\\\ \\\\\\  } /|
+                | | /~~~~~\\\\\\~\\\\\\´-´|
                 |                   |
                 |-------------------|
                 |The High Priestess |
