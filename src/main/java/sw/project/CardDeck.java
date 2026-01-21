@@ -118,6 +118,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "A new beginning, adventure, and limitless potential."));
+        //fertig!!
 
         // Additional cards would follow here
         // In practice, all 78 Tarot cards should be included
