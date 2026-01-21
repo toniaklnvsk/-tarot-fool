@@ -466,6 +466,7 @@ public class CardDeck {
                 """,
                 "Balance, moderation, harmony, and finding the middle path."));
 
+        //fertig
         cards.add(new Card("The Devil", """
                 .-------------------.
                 |        XV         |
