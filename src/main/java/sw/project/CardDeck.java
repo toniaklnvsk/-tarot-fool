@@ -246,7 +246,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Tradition, guidance, spiritual wisdom, and learning from a mentor."));
-
+            //fertig
         cards.add(new Card("The Lovers", """
                 .-------------------.
                 |         VI        |
