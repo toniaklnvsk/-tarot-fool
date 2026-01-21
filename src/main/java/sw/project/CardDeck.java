@@ -651,6 +651,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Inspiration, creativity, new opportunities, and the spark of action."));
+        //fertig
 
         cards.add(new Card("Three of Wands", """
                 .-------------------.
@@ -675,6 +676,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Expansion, long-term planning, progress, and looking toward future possibilities."));
+        //fertig
         cards.add(new Card("Four of Wands", """
                 .-------------------.
                 |         IV        |
@@ -689,15 +691,15 @@ public class CardDeck {
                 |  |  |        |  | |
                 |  |  |        |  | |
                 |  |  |* o  O *|  | |
-                |  |/\\\\\\|/  |  | |
+                |  |/\\\\\\|/  |     | |
                 |  |  |  |  |  |  | |
-                |  |  |  /  /\\\\\\ |
-                |  |  | /  V  \\\\\\|
+                |  |  |  /  /\\\\\\    |
+                |  |  | /  V  \\\\\\   |
                 |                   |
                 |                   |
                 `-------------------´
                 """, "Celebration, stability, harmony"));
-
+//fertig
     }
 
 }
