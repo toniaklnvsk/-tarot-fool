@@ -246,7 +246,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Tradition, guidance, spiritual wisdom, and learning from a mentor."));
-            //fertig
+            //fertig!!
         cards.add(new Card("The Lovers", """
                 .-------------------.
                 |         VI        |
@@ -270,7 +270,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Love, harmony, relationships, and meaningful choices."));
-
+        //fertig!!
         cards.add(new Card("The Chariot", """
                 .-------------------.
                 |        VII        |
@@ -593,7 +593,7 @@ public class CardDeck {
                 |        XX         |
                 |                   |
                 |  /W\\\\\\ @@@@@ /W\\\\\\|
-                |    @@(-ʖ-)@@      |
+                |    @@(-3-)@@      |
                 |     @  \\\\\\\\\\ @    |
                 |      ___\\\\\\\\\\     |
                 |      )  )\\\\\\\\\\    |
@@ -611,7 +611,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Awakening, self-reflection, accountability, and a call to a higher purpose."));
-
+        //fertig!!
         cards.add(new Card("The World", """
                 .-------------------.
                 |        XXI        |
