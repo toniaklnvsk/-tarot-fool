@@ -95,6 +95,7 @@ public class CardDeck {
         // Note: In a real implementation, consider loading cards from a file
         // or external resource for maintainability
 
+        //fertig
         cards.add(new Card("The Fool", """
                 .-------------------.
                 |         0  *  *{  |
@@ -664,8 +665,8 @@ public class CardDeck {
                 |   |    __    | |  |
                 |   |   (  )   | |  |
                 |   |   /==L___|_|  |
-                |   |  / \\___|_3   |
-                |   | /   \\ | | |  |
+                |   |  / \\___|_3    |
+                |   | /   \\ | | |   |
                 |   | |     _| | |  |
                 |   | |      | | |  |
                 |   | ||     | | |  |
@@ -679,6 +680,7 @@ public class CardDeck {
                 """,
                 "Expansion, long-term planning, progress, and looking toward future possibilities."));
 
+        //fertig
         cards.add(new Card("Four of Wands", """
                 .-------------------.
                 |         IV        |
@@ -701,7 +703,6 @@ public class CardDeck {
                 |                   |
                 `-------------------´
                 """, "Celebration, stability, harmony"));
-//fertig
     }
 
 }
