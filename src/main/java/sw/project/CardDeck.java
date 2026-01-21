@@ -415,7 +415,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Letting go, sacrifice, patience, and seeing things from a new perspective."));
-
+            //fertig
         cards.add(new Card("Death", """
                 .-------------------.
                 |       XIII        |
@@ -512,18 +512,19 @@ public class CardDeck {
                 """,
                 "Sudden change, chaos, revelation, and the collapse of false structures."));
 
+        //ferig
         cards.add(new Card("The Star", """
                 .-------------------.
                 |        XVII       |
                 |  *             *  |
-                |       \\\\\\>/\\\\\\</      |
+                |       \\\\\\>/\\\\\\</  |
                 | *    <=<  >=>   * |
-                |       /v\\\\\\/v\\\\\\ *    |
+                |       /v\\\\\\/v\\\\\\ *|
                 |    *   ___        |
-                |       (･ω･)___    |
-                | *    //( ( \\\\\\-\\\\\\\\   |
-                |     //  \\\\\\.  \\\\\\ \\\\\\\\  |
-                |   _// .--\\\\\\ / ) >D |
+                |       (*w*)___    |
+                | *    //( (\\\\\\-\\\\\\\\|
+                |     //  \\\\\\.\\\\\\\\\\\\|
+                |   _// .--\\ / ) >D |
                 |  ( )  | /-/ /b ~  |
                 |~~~A~~~||~ |_/  ~  |
                 |   ~  c_d ~~    ~  |
@@ -532,9 +533,10 @@ public class CardDeck {
                 |                   |
                 |-------------------|
                 |     The Star      |
-                \\`-------------------´
+                `-------------------´
                 """,
                 "Hope, healing, renewal, and faith in the future."));
+
                 //fertig
         cards.add(new Card("The Moon", """
                 .-------------------.
@@ -584,28 +586,28 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Joy, success, vitality, and clarity after darkness."));
-
+            //fertig
         cards.add(new Card("Judgement", """
                 .-------------------.
                 |        XX         |
                 |                   |
-                |  /W\\\\\\ @@@@@ /W\\\\\\    |
+                |  /W\\\\\\ @@@@@ /W\\\\\\|
                 |    @@(-ʖ-)@@      |
-                |     @  \\\\\\\\\\ @       |
-                |      ___\\\\\\\\\\        |
-                |      )  )\\\\\\\\\\       |
-                |     ( + ( \\\\\\\\\\      |
-                |      )___) \\\\\\\\\\     |
-                |            / \\\\\\    |
+                |     @  \\\\\\\\\\ @    |
+                |      ___\\\\\\\\\\     |
+                |      )  )\\\\\\\\\\    |
+                |     ( + ( \\\\\\\\\\   |
+                |      )___) \\\\\\\\\\  |
+                |            / \\\\\\  |
                 |      O    . . .   |
-                |  O  \\\\\\|/  . . . .  |
-                | \\\\\\|/ / \\\\\\       O   |
-                | / \\\\\\          \\\\\\|/  |
-                |         \\\\\\o/  / \\\\\\  |
-                |         / \\\\\\       |
+                |  O  \\\\\\|/ . . . . |
+                | \\\\\\|/ / \\\\\\    O  |
+                | / \\\\\\      \\\\\\|/  |
+                |     \\\\\\o/  / \\\\\\  |
+                |         / \\\\\\  ###|
                 |-------------------|
                 |     Judgement     |
-                \\`-------------------´
+                `-------------------´
                 """,
                 "Awakening, self-reflection, accountability, and a call to a higher purpose."));
 
