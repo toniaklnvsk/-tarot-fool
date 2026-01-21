@@ -356,8 +356,8 @@ public class CardDeck {
                 |   . *  \\\\\\|/  *.  |
                 |   |-----+-----|   |
                 |   . o /|\\\\\\  ^ .  |
-                |    \\\\\\  / | \\\\\\  /|
-                |     \\`.__|__.´    |
+                |   \\\\\\  / |  \\\\\\   |
+                |    \\`.__|__.´/    |
                 |                   |
                 |  _o_         _o_  |
                 | (-_-)       (-_-) |
@@ -392,7 +392,7 @@ public class CardDeck {
                  `-------------------´
                 """,
                 "Fairness, truth, responsibility, and the consequences of your actions."));
-
+//fertig!!
 
         cards.add(new Card("The Hanged Man", """
                 .-------------------.
@@ -514,7 +514,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Sudden change, chaos, revelation, and the collapse of false structures."));
-
+//fertig!!
 
         cards.add(new Card("The Star", """
                 .-------------------.
