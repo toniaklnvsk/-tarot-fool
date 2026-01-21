@@ -341,28 +341,28 @@ public class CardDeck {
                \\`------------------´
                """,
                 "Introspection, inner guidance, wisdom gained through solitude and reflection."));
-
+        //fertig
         cards.add(new Card("Wheel of Fortune", """
                 .-------------------.
                 |         X         |
                 |  _o_         _o_  |
-                | (¬‿¬)       (↼_↼) |
+                | (-_-)       (-_-) |
                 |                   |
                 |       _____       |
-                |     .´  |  \\`.     |
-                |    /  \\\\\\ | /  \\\\\\    |
-                |   . ☆  \\\\\\|/  口.   |
+                |     .´  |  \\`.    |
+                |    /\\\\\\ | /\\\\\\    |
+                |   . *  \\\\\\|/  *.  |
                 |   |-----+-----|   |
-                |   . 〇 /|\\\\\\  △ .   |
-                |    \\\\\\  / | \\\\\\  /    |
-                |     \\`.__|__.´     |
+                |   . o /|\\\\\\  ^ .  |
+                |    \\\\\\  / | \\\\\\  /|
+                |     \\`.__|__.´    |
                 |                   |
                 |  _o_         _o_  |
-                | (¬_¬)       (↼‿↼) |
+                | (-_-)       (-_-) |
                 |                   |
                 |-------------------|
                 | Wheel of Fortune  |
-                \\`-------------------´
+                `-------------------´
                 """,
                 "Change, cycles of fate, luck, and turning points beyond your control."));
 
@@ -580,7 +580,7 @@ public class CardDeck {
                 |  \\\\\\   ('')       |
                 |-------------------|
                 |      The Sun      |
-                \\`-------------------´
+                `-------------------´
                 """,
                 "Joy, success, vitality, and clarity after darkness."));
 
@@ -655,8 +655,8 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Inspiration, creativity, new opportunities, and the spark of action."));
-        //fertig
 
+        //fertig
         cards.add(new Card("Three of Wands", """
                 .-------------------.
                 |        III        |
