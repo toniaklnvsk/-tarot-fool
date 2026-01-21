@@ -508,7 +508,7 @@ public class CardDeck {
                 |   /\\\\\\/\\\\\\/\\\\\\/\\\\\\/\\\\\\/\\\\\\    |
                 |-------------------|
                 |     The Tower     |
-                \\`-------------------´
+                `-------------------´
                 """,
                 "Sudden change, chaos, revelation, and the collapse of false structures."));
 
