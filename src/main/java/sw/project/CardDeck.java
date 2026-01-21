@@ -246,7 +246,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Tradition, guidance, spiritual wisdom, and learning from a mentor."));
-            //fertig
+            //fertig!!
         cards.add(new Card("The Lovers", """
                 .-------------------.
                 |         VI        |
@@ -270,7 +270,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Love, harmony, relationships, and meaningful choices."));
-
+        //fertig!!
         cards.add(new Card("The Chariot", """
                 .-------------------.
                 |        VII        |
@@ -449,10 +449,10 @@ public class CardDeck {
                 |     A (   ) A     |
                 |   /'-\\\\@@@@@/-'   |
                 |  /   @(-_-)@      |
-                | /   w/\\\\\\___/\\\\w\\ |
-                |/  w/|   ^   |\\w \\\\|
+                | /   w/\\\\___/\\\\w\\\\\\|
+                |/  w/|   ^  |\\\\w\\\\\\|
                 | w/ w|   ( )|w \\\\w |
-                |/ w  |( )  \\\\\\E|w \\|
+                |/ w  |( )\\\\\\E\\\\w\\\\\\|
                 |w/   |3/   |    \\\\w|
                 |      |    |   *+  |
                 |^*^*^ |    | *     |
@@ -465,7 +465,6 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Balance, moderation, harmony, and finding the middle path."));
-
         //fertig
         cards.add(new Card("The Devil", """
                 .-------------------.
@@ -515,7 +514,7 @@ public class CardDeck {
                 """,
                 "Sudden change, chaos, revelation, and the collapse of false structures."));
 
-        //fertig
+
         cards.add(new Card("The Star", """
                 .-------------------.
                 |        XVII       |
@@ -594,7 +593,7 @@ public class CardDeck {
                 |        XX         |
                 |                   |
                 |  /W\\\\\\ @@@@@ /W\\\\\\|
-                |    @@(-ʖ-)@@      |
+                |    @@(-3-)@@      |
                 |     @  \\\\\\\\\\ @    |
                 |      ___\\\\\\\\\\     |
                 |      )  )\\\\\\\\\\    |
@@ -612,8 +611,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Awakening, self-reflection, accountability, and a call to a higher purpose."));
-
-        //ferig
+        //fertig!!
         cards.add(new Card("The World", """
                 .-------------------.
                 |        XXI        |
@@ -622,13 +620,13 @@ public class CardDeck {
                 |   .o         o.   |
                 | .o     %%%%    o. |
                 | o   ~%%(-.-)    o |
-                | .      /   \\\\\\.   |
+                | .      /   \\\\\\  . |
                 | o   * /(   )\\\\ * o|
                 | .  |//  )  (\\\\\\\\|.|
                 | o  d/ (\\\\\\)\\\\ b o |
-                | .   * \\\\\\\\\\\\| *.  |
+                | .   * \\\\\\\\\\\\  | *.|
                 | o     /| |      o |
-                | .     |/\\\\\\|  .   |
+                | .     |/\\\\\\|    . |
                 |  o     b  b    o  |
                 |   \\`o . . . . o´  |
                 |(ˆ(oo)ˆ)    (´(|)ˋ)|
