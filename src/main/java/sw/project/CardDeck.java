@@ -511,7 +511,8 @@ public class CardDeck {
                 \\`-------------------´
                 """,
                 "Sudden change, chaos, revelation, and the collapse of false structures."));
-            //ferig
+
+        //ferig
         cards.add(new Card("The Star", """
                 .-------------------.
                 |        XVII       |
@@ -585,28 +586,28 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Joy, success, vitality, and clarity after darkness."));
-
+            //fertig
         cards.add(new Card("Judgement", """
                 .-------------------.
                 |        XX         |
                 |                   |
-                |  /W\\\\\\ @@@@@ /W\\\\\\    |
+                |  /W\\\\\\ @@@@@ /W\\\\\\|
                 |    @@(-ʖ-)@@      |
-                |     @  \\\\\\\\\\ @       |
-                |      ___\\\\\\\\\\        |
-                |      )  )\\\\\\\\\\       |
-                |     ( + ( \\\\\\\\\\      |
-                |      )___) \\\\\\\\\\     |
-                |            / \\\\\\    |
+                |     @  \\\\\\\\\\ @    |
+                |      ___\\\\\\\\\\     |
+                |      )  )\\\\\\\\\\    |
+                |     ( + ( \\\\\\\\\\   |
+                |      )___) \\\\\\\\\\  |
+                |            / \\\\\\   
                 |      O    . . .   |
-                |  O  \\\\\\|/  . . . .  |
-                | \\\\\\|/ / \\\\\\       O   |
-                | / \\\\\\          \\\\\\|/  |
-                |         \\\\\\o/  / \\\\\\  |
-                |         / \\\\\\       |
+                |  O  \\\\\\|/ . . . .  |
+                | \\\\\\|/ / \\\\\\    O  |
+                | / \\\\\\      \\\\\\|/  |
+                |     \\\\\\o/  / \\\\\\  |
+                |         / \\\\\\       ###|
                 |-------------------|
                 |     Judgement     |
-                \\`-------------------´
+                `-------------------´
                 """,
                 "Awakening, self-reflection, accountability, and a call to a higher purpose."));
 
