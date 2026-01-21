@@ -441,6 +441,7 @@ public class CardDeck {
                 """,
                 "Transformation, endings that lead to new beginnings, and profound change."));
 
+        //fertig
         cards.add(new Card("Temperance", """
                 .-------------------.
                 |        XIV        |
@@ -461,7 +462,7 @@ public class CardDeck {
                 |                   |
                 |-------------------|
                 |    Temperance     |
-                \\`-------------------´
+                `-------------------´
                 """,
                 "Balance, moderation, harmony, and finding the middle path."));
 
