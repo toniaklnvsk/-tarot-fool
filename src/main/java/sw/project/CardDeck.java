@@ -441,7 +441,7 @@ public class CardDeck {
                 """,
                 "Transformation, endings that lead to new beginnings, and profound change."));
 
-        //fertig
+        //ferig
         cards.add(new Card("Temperance", """
                 .-------------------.
                 |        XIV        |
