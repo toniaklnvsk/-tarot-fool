@@ -151,7 +151,7 @@ public class CardDeck {
 
         cards.add(new Card("The High Priestess", """
                 .-------------------.
-                |        II         |
+                |         II        |
                 | \\ ^/ *    *   \\\\^/|
                 |  ^     *     ^  ^ |
                 |   | * {( )} * |   |
@@ -172,6 +172,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Intuition, inner wisdom, and secrets waiting to be revealed."));
+        //fertig!!
 
         cards.add(new Card("The Empress", """
                 .-------------------.
