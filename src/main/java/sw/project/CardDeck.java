@@ -367,6 +367,7 @@ public class CardDeck {
                 """,
                 "Change, cycles of fate, luck, and turning points beyond your control."));
 
+        //fertig
         cards.add(new Card("Justice", """
                  .-------------------.
                  |  |      XI        |
