@@ -382,10 +382,11 @@ public class CardDeck {
                  |                   |
                  |-------------------|
                  |      Justice      |
-                 \\`-------------------´
+                 `-------------------´
                 """,
                 "Fairness, truth, responsibility, and the consequences of your actions."));
 
+        // fertig
         cards.add(new Card("The Hanged Man", """
                 .-------------------.
                 |        XII        |
@@ -394,19 +395,19 @@ public class CardDeck {
                 |~       | ||      ~|
                 |        | ||       |
                 |   .------||-o     |
-                |    \\\\\\ \\\\\\--/_|       |
-                |     \\\\\\/\\\\\\/  \\\\\\       |
-                |      \\\\\\    /       |
+                |\\\\ \\\\\\--/_|        |
+                |\\\\\\/\\\\\\/ \\         |
+                | \\\\\\    /          |
                 |      |    |       |
-                |   /--/    \\\\\\--\\\\\\    |
-                |   \\\\\\___/--\\\\\\___/    |
-                |     .´(◕ ◕)\\`.     |
+                |   /--/--\\\\\\       |
+                |\\___/--\\\\\\___/     |
+                |     .´(◕ ◕)\\`.    |
                 |     ;  ###  ;     |
-                |      \\`.| |.´      |
+                |      \\`.| |.´     |
                 |                   |
                 |-------------------|
                 |  The Hanged Man   |
-                \\`-------------------´
+                `-------------------´
                 """,
                 "Letting go, sacrifice, patience, and seeing things from a new perspective."));
 
@@ -439,18 +440,18 @@ public class CardDeck {
                 |        XIV        |
                 |        ___        |
                 |     A (   ) A     |
-                |   /'-\\\\@@@@@/-'\\\\\\   |
-                |  /   @(-_-)@   \\\\\\  |
+                |   /'-\\\\@@@@@/-' |
+                |  /   @(-_-)@      |
                 | /   w/\\\\\\___/\\\\w   \\\\\\ |
-                |/  w/|   △   |\\\\w  \\\\\\|
+                |/  w/|   ^   |\\\\w  \\\\\\|
                 | w/ w|    ( )|w \\\\w |
                 |/ w  |( )  \\\\\\E| \\\\w \\\\\\|
                 |w/   |3/   |     \\\\w|
-                |      |    |   ❀   |
-                |^*^*^ |    | ❀     |
-                |      |    |     ❀ |
-                |      /     \\\\\\      |
-                |     /~~~~~~~\\\\\\     |
+                |      |    |   *+  |
+                |^*^*^ |    | *     |
+                |      |    |     * |
+                |      /     \\\\\\ |
+                |     /~~~~~~~\\\\\\|
                 |                   |
                 |-------------------|
                 |    Temperance     |
@@ -554,6 +555,7 @@ public class CardDeck {
                 """,
                 "Illusion, uncertainty, intuition, and hidden fears coming to the surface."));
 
+        // fertig
         cards.add(new Card("The Sun", """
                 .-------------------.
                 |        XIX        |
@@ -576,7 +578,7 @@ public class CardDeck {
                 |      The Sun      |
                 \\`-------------------´
                 """,
-                "Joy, success, vitality, and clarity after ."));
+                "Joy, success, vitality, and clarity after darkness."));
 
         cards.add(new Card("Judgement", """
                 .-------------------.
