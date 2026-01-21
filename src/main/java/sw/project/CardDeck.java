@@ -145,6 +145,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Manifestation, skill, and using your talents to achieve goals."));
+        //fertig!!
 
         cards.add(new Card("The High Priestess", """
                 .-------------------.
