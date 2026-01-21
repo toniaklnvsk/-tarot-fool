@@ -415,7 +415,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Letting go, sacrifice, patience, and seeing things from a new perspective."));
-
+            //fertig
         cards.add(new Card("Death", """
                 .-------------------.
                 |       XIII        |
