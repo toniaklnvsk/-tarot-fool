@@ -484,7 +484,7 @@ public class CardDeck {
                 | /\\\\\\             /\\\\\\ |
                 |-------------------|
                 |    The Devil      |
-                \\`-------------------´
+                `-------------------´
                 """,
                 "Temptation, unhealthy attachments, addiction, and feeling trapped by desires."));
 
