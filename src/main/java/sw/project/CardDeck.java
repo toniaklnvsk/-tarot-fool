@@ -294,7 +294,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Determination, willpower, victory, and overcoming obstacles."));
-        //fertig
+
         cards.add(new Card("Strength", """
                 .-------------------.
                 |        VIII       |
@@ -342,7 +342,7 @@ public class CardDeck {
                \\`------------------´
                """,
                 "Introspection, inner guidance, wisdom gained through solitude and reflection."));
-        //fertig
+
         cards.add(new Card("Wheel of Fortune", """
                 .-------------------.
                 |         X         |
@@ -391,7 +391,7 @@ public class CardDeck {
                 """,
                 "Fairness, truth, responsibility, and the consequences of your actions."));
 
-        // fertig
+
         cards.add(new Card("The Hanged Man", """
                 .-------------------.
                 |        XII        |
@@ -415,7 +415,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Letting go, sacrifice, patience, and seeing things from a new perspective."));
-            //fertig
+            //fertig!!
         cards.add(new Card("Death", """
                 .-------------------.
                 |       XIII        |
@@ -512,7 +512,7 @@ public class CardDeck {
                 """,
                 "Sudden change, chaos, revelation, and the collapse of false structures."));
 
-        //ferig
+
         cards.add(new Card("The Star", """
                 .-------------------.
                 |        XVII       |
@@ -537,7 +537,7 @@ public class CardDeck {
                 """,
                 "Hope, healing, renewal, and faith in the future."));
 
-                //fertig
+                //fertig!!
         cards.add(new Card("The Moon", """
                 .-------------------.
                 |        XVIII      |
@@ -548,35 +548,34 @@ public class CardDeck {
                 |     ~\\\\\\    }  /~ |
                 |      /\\`. /_.´\\\\\\ |
                 |       *   *   *   |
-                |Е-Ж-.-3   *   *    |
-                |   *   *  Е-Ж-.-3  |
-                |     с*_*с         |
+                |Е-x-.-3   *   *    |
+                |   *   *  E-x-.-3  |
+                |     s*_*s         |
                 |     (o o)         |
-                |         =^.и.^=   |
-                |  U^и^U   (m m)    |
+                |         =^.n.^=   |
+                |  U^n^U   (m m)    |
                 |  (m m)            |
-                |       лО>         |
+                |       yО>         |
                 |-------------------|
                 |     The Moon      |
                 `-------------------´
                 """,
                 "Illusion, uncertainty, intuition, and hidden fears coming to the surface."));
-
-        // fertig
+        // fertig!!
         cards.add(new Card("The Sun", """
                 .-------------------.
                 |        XIX        |
                 | *  *.       .*  * |
                 |*  */    \\\\\\ * *   |
-                |* * .  ʘ   ʘ  . *  |
+                |* * .  .   .  . *  |
                 |*  *\\\\\\       /* * |
                 | *  *\\`-.....-´*  o|
                 |  *  *  *  *   //( |
                 |*   *   *   * //  )|
                 |   *    *    //(  (|
                 |  *  ~___~  //  )_)|
-                | *   (◠◡◠) //     |
-                |*╰/\\\\\\╯@/\\\\\\_/|    |
+                | *   (O_O) //      |
+                |*>/\\\\\\<@/\\\\\\_/|    |
                 |_\\\\\\ _ /@   @/     |
                 | ~~/ d/  @( o o|   |
                 |  (     @  |/ /    |
@@ -586,7 +585,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Joy, success, vitality, and clarity after darkness."));
-            //fertig
+            //fertig!!
         cards.add(new Card("Judgement", """
                 .-------------------.
                 |        XX         |
