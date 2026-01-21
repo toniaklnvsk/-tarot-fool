@@ -514,7 +514,7 @@ public class CardDeck {
                 """,
                 "Sudden change, chaos, revelation, and the collapse of false structures."));
 
-
+        //fertig
         cards.add(new Card("The Star", """
                 .-------------------.
                 |        XVII       |
