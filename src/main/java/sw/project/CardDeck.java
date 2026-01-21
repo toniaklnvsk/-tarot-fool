@@ -676,7 +676,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Expansion, long-term planning, progress, and looking toward future possibilities."));
-        //fertig
+
         cards.add(new Card("Four of Wands", """
                 .-------------------.
                 |         IV        |
