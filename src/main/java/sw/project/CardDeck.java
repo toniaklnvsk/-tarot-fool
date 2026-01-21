@@ -386,6 +386,7 @@ public class CardDeck {
                 """,
                 "Fairness, truth, responsibility, and the consequences of your actions."));
 
+        // fertig
         cards.add(new Card("The Hanged Man", """
                 .-------------------.
                 |        XII        |
