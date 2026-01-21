@@ -636,78 +636,7 @@ public class CardDeck {
                 """,
                 "Completion, fulfillment, achievement, and the end of a major journey."));
         //fertig!!
-        cards.add(new Card("Ace of Wands", """
-                .-------------------.
-                |     *  *          |
-                |      *( ) *       |
-                |     * | }/        |
-                |     * | |   *     |
-                |       { |   __.   |
-                |       | | .( _).  |
-                |    *  | / ( ( _)  |
-                |  *   || * \\ __ ). |
-                |      _|p.   (_  _)|
-                |   ( |\\\\\\  (  ))   |
-                |   (\\ _d  )--/ __) |
-                |   (\\ _d____(_)    |
-                |   (\\ _d ._(_  )./ |
-                |       || (__ _)_) |
-                |       **   (__)   |
-                |                   |
-                |-------------------|
-                |    Ace of Wands   |
-                `-------------------´
-                """,
-                "Inspiration, creativity, new opportunities, and the spark of action."));
 
-        //fertig
-        cards.add(new Card("Three of Wands", """
-                .-------------------.
-                |        III        |
-                |                *  |
-                |   *            |  |
-                |   |          * |  |
-                |   |    __    | |  |
-                |   |   (  )   | |  |
-                |   |   /==L___|_|  |
-                |   |  / \\___|_3    |
-                |   | /   \\ | | |   |
-                |   | |     _| | |  |
-                |   | |      | | |  |
-                |   | ||     | | |  |
-                |   | || | | / | |  |
-                |   |  | | ||  | |  |
-                |   |  |_L_L/  | *  |
-                |   *    d b   |    |
-                |              *    |
-                |                   |
-                `-------------------´
-                """,
-                "Expansion, long-term planning, progress, and looking toward future possibilities."));
-
-        //fertig
-        cards.add(new Card("Four of Wands", """
-                .-------------------.
-                |         IV        |
-                |  *  *        *  * |
-                | *|* |        | *|*|
-                | {|~*|~      ~|*~|}|
-                |  |~{|*~~*~~*~|}~| |
-                |  | ~|~*~~*~~*|~ | |
-                |  |  |        |  | |
-                |  |  |        |  | |
-                |  |  |        |  | |
-                |  |  |        |  | |
-                |  |  |        |  | |
-                |  |  |* o  O *|  | |
-                |  |/\\\\\\|/  |     | |
-                |  |  |  |  |  |  | |
-                |  |  |  /  /\\\\\\    |
-                |  |  | /  V  \\\\\\   |
-                |                   |
-                |                   |
-                `-------------------´
-                """, "Celebration, stability, harmony"));
     }
 
 }
