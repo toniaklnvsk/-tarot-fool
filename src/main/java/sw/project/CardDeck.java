@@ -318,7 +318,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Courage, inner strength, patience, and self-control."));
-
+            //fertig
         cards.add(new Card("The Hermit", """
                .-------------------.
                |         IX        |
@@ -339,7 +339,7 @@ public class CardDeck {
                |       ||______/   |
                |-------------------|
                |     The Hermit    |
-               \\`------------------´
+               `------------------´
                """,
                 "Introspection, inner guidance, wisdom gained through solitude and reflection."));
         //fertig
