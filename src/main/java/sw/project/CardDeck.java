@@ -576,7 +576,7 @@ public class CardDeck {
                 |      The Sun      |
                 \\`-------------------´
                 """,
-                "Joy, success, vitality, and clarity after darkness."));
+                "Joy, success, vitality, and clarity after ."));
 
         cards.add(new Card("Judgement", """
                 .-------------------.
