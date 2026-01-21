@@ -289,7 +289,7 @@ public class CardDeck {
                 `-------------------´
                 """,
                 "Determination, willpower, victory, and overcoming obstacles."));
-
+        //fertig
         cards.add(new Card("Strength", """
                 .-------------------.
                 |        VIII       |
@@ -298,11 +298,11 @@ public class CardDeck {
                 |      @@@@@        |
                 |     (0_0*)        |
                 |/****              |
-                |//|*  |\\\\\\\\\\  |
-                |\\\\\\V  *  V/     |
+                |//|*  |\\\\\\\\\\       |
+                |\\\\\\V  *  V/        |
                 |     m   * m       |
-                | /`@@´\\\\\\       |
-                |   @ =･+･=@-----.  |
+                | /`@@´\\\\\\          |
+                |   @ =+=@-----     |
                 |    @@@@@@@    y ) |
                 |     @@@@@@ ._///  |
                 |       @@@ /  |||  |
