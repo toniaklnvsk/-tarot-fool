@@ -555,6 +555,7 @@ public class CardDeck {
                 """,
                 "Illusion, uncertainty, intuition, and hidden fears coming to the surface."));
 
+        // fertig
         cards.add(new Card("The Sun", """
                 .-------------------.
                 |        XIX        |
