@@ -95,6 +95,7 @@ public class CardDeck {
         // Note: In a real implementation, consider loading cards from a file
         // or external resource for maintainability
 
+        //fertig
         cards.add(new Card("The Fool", """
                 .-------------------.
                 |         0  *  *{  |
@@ -102,13 +103,13 @@ public class CardDeck {
                 |       /P  *   *  *|
                 |      / ###~8     *|
                 |     / (^_^)       |
-                |    /  /   \\    * |
-                |  E/==/\\*-*/\\===3|
-                |       /   \\      |
-                |      /~~~~~\\     |
-                |     (/(/   /\\_;\\|
-                |     ;\\|| \\\\~/  |
-                | ;\\~/  ||  \\\\   |
+                |    /  /   \\    *  |
+                |  E/==/\\*-*/\\===3  |
+                |       /   \\       |
+                |      /~~~~~\\      |
+                |     (/(/   /\\_;\\  |
+                |     ;\\|| \\\\~/     |
+                | ;\\~/  ||  \\\\      |
                 |/     od   o/      |
                 |                   |
                 |            U(`e`)U|
