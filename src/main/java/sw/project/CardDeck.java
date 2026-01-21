@@ -95,7 +95,7 @@ public class CardDeck {
         // Note: In a real implementation, consider loading cards from a file
         // or external resource for maintainability
 
-        //fertig
+        //schreibt fertig, wenn die Karte fertig ist xD
         cards.add(new Card("The Fool", """
                 .-------------------.
                 |         0  *  *{  |
@@ -152,20 +152,20 @@ public class CardDeck {
         cards.add(new Card("The High Priestess", """
                 .-------------------.
                 |        II         |
-                | \\\\\\^/  *     *   \\\\\\^/|
-                |  ^     *     ^  ^|
+                | \\\^/ *     *   \\\\\\^/|
+                |  ^     *     ^  ^ |
                 |   | * {( )} * |   |
                 |   |   )---(   |   |
                 |   |   (^-^)   |   |
-                |   |* /|\\\\\\ /|\\\\\\ *|   |
+                | |* /|\\\\\\ /|\\ *|   |
                 | B | / |-+-| \\\\\\ | J |
                 |   | | |   | | |   |
                 |   | | |   | | |   |
                 |   |*|_|___|_|*|   |
-                |   | (  \\\\\\    ) -.  |
-                |   |  \\\\\\  \\\\\\  /  ) \\\\\\ |
-                |   |  /   \\\\\\ \\\\\\  } / |
-                |   | /~~~~~\\\\\\~\\\\\\´-´  |
+                |   | (  \\\\\\  ) -.  |
+                |   |\\\\\\  \\\\\\  /  )\\\\\\|
+                |   |  /\\\\\\ \\\\\\  } / |
+                | | /~~~~~\\\\\\~\\\\\\´-´|
                 |                   |
                 |-------------------|
                 |The High Priestess |
