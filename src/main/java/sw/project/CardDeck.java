@@ -630,7 +630,7 @@ public class CardDeck {
                 \\`-------------------´
                 """,
                 "Completion, fulfillment, achievement, and the end of a major journey."));
-
+        //fertig
         cards.add(new Card("Ace of Wands", """
                 .-------------------.
                 |     *  *          |
@@ -640,12 +640,12 @@ public class CardDeck {
                 |       { |   __.   |
                 |       | | .( _).  |
                 |    *  | / ( ( _)  |
-                |  *   || * \\ __ ).|
+                |  *   || * \\ __ ). |
                 |      _|p.   (_  _)|
-                |   ( |\\\\\\  (  ))|
-                |   (\\ _d  )--/ __)|
-                |   (\\ _d____(_)   |
-                |   (\\ _d ._(_  )./|
+                |   ( |\\\\\\  (  ))   |
+                |   (\\ _d  )--/ __) |
+                |   (\\ _d____(_)    |
+                |   (\\ _d ._(_  )./ |
                 |       || (__ _)_) |
                 |       **   (__)   |
                 |                   |
