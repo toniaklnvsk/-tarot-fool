@@ -673,6 +673,29 @@ public class CardDeck {
                 \\`-------------------´
                 """,
                 "Expansion, long-term planning, progress, and looking toward future possibilities."));
+        cards.add(new Card("Four of Wands", """
+                .-------------------.
+                |         IV        |
+                |  *  *        *  * |
+                | *|* |        | *|*|
+                | {|~*|~      ~|*~|}|
+                |  |~{|*~~*~~*~|}~| |
+                |  | ~|~*~~*~~*|~ | |
+                |  |  |        |  | |
+                |  |  |        |  | |
+                |  |  |        |  | |
+                |  |  |        |  | |
+                |  |  |        |  | |
+                |  |  |* o  O *|  | |
+                |  |/\\\\\\|/  |  | |
+                |  |  |  |  |  |  | |
+                |  |  |  /  /\\\\\\ |
+                |  |  | /  V  \\\\\\|
+                |                   |
+                |                   |
+                `-------------------´
+                """, "Celebration, stability, harmony"));
+
     }
 
 }
