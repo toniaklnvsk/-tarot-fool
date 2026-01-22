@@ -26,6 +26,7 @@ public class Card {
     /** Single meaning of the card, displayed when drawn. */
     private final String meaning;
 
+    /** Single meaning of the card when it is reversed */
     private final String reversedMeaning;
 
     /**
