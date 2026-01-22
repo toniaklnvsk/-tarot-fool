@@ -26,6 +26,8 @@ public class Card {
     /** Single meaning of the card, displayed when drawn. */
     private final String meaning;
 
+    private final String reversedMeaning;
+
     /**
      * Constructs a new Card with the specified name and image.
      * The card orientation is initially {@code null} and must be set
@@ -35,10 +37,11 @@ public class Card {
      * @param image the ASCII art representation of the card, must not be {@code null}
      */
 
-    public Card(String name, String image, String meaning) {
+    public Card(String name, String image, String meaning, String reversedMeaning) {
         this.name = name;
         this.image = image;
         this.meaning = meaning;
+        this.reversedMeaning = reversedMeaning;
     }
 
     /**
