@@ -81,10 +81,16 @@ public class Card {
 
     public void setOrientation() {
        cardOrientation = CardOrientation.getRandomOrientation();
+
     }
 
     /**Returns the meaning of the card. */
     public String getMeaning() {
         return meaning;
+    }
+
+    /**Returns the reversed meaning of the card. */
+    public String getReversedMeaning() {
+        return reversedMeaning;
     }
 }
