@@ -118,7 +118,8 @@ public class CardDeck {
                 |      The Fool     |
                 `-------------------´
                 """,
-                "A new beginning, adventure, and limitless potential."));
+                "A new beginning, adventure, and limitless potential.",
+                "Recklessness, fear of the unknown, poor judgment, missed opportunities"));
         //fertig!!
 
         // Additional cards would follow here
@@ -146,7 +147,8 @@ public class CardDeck {
                 |   The Magician    |
                 `-------------------´
                 """,
-                "Manifestation, skill, and using your talents to achieve goals."));
+                "Manifestation, skill, and using your talents to achieve goals.",
+                "Manipulation, deceit, untapped potential, lack of focus"));
         //fertig!!
 
         cards.add(new Card("The High Priestess", """
@@ -171,7 +173,8 @@ public class CardDeck {
                 |The High Priestess |
                 `-------------------´
                 """,
-                "Intuition, inner wisdom, and secrets waiting to be revealed."));
+                "Intuition, inner wisdom, and secrets waiting to be revealed.",
+                "Blocked intuition, secrets, emotional disconnection, ignoring inner voice"));
         //fertig!!
 
         cards.add(new Card("The Empress", """
@@ -196,7 +199,8 @@ public class CardDeck {
                 |    The Empress    |
                 `-------------------´
                 """,
-                "Creativity, nurturing, and abundance in life."));
+                "Creativity, nurturing, and abundance in life.",
+                "Creative block, dependence, neglect, lack of self-care"));
         //fertig!!
 
         cards.add(new Card("The Emperor", """
@@ -221,7 +225,8 @@ public class CardDeck {
                 |    The Emperor    |
                 `-------------------´
                 """,
-                "Structure, stability, and taking control of your life."));
+                "Structure, stability, and taking control of your life.",
+                "Abuse of power, rigidity, control issues, immaturity"));
         //fertig!!
         cards.add(new Card("The Hierophant", """
                 .-------------------.
@@ -245,7 +250,8 @@ public class CardDeck {
                 |   The Hierophant  |
                 `-------------------´
                 """,
-                "Tradition, guidance, spiritual wisdom, and learning from a mentor."));
+                "Tradition, guidance, spiritual wisdom, and learning from a mentor.",
+                "Rebellion, breaking traditions, unconventional beliefs, restriction"));
             //fertig!!
         cards.add(new Card("The Lovers", """
                 .-------------------.
@@ -269,31 +275,34 @@ public class CardDeck {
                 |    The Lovers     |
                 `-------------------´
                 """,
-                "Love, harmony, relationships, and meaningful choices."));
+                "Love, harmony, relationships, and meaningful choices.",
+                "Imbalance, misalignment, disharmony, difficult choices"));
         //fertig!!
         cards.add(new Card("The Chariot", """
                 .-------------------.
                 |        VII        |
                 |   --------------  |
-                |   |* */_*_\\\\\\* *|   |
-                |   |_*/(-.-)\\\\\\*_|   |
-                |   | __/\\\\\\ /\\\\\\__ |   |
-                |   |(   [][][]   )|   |
-                | o | \\\\\\|  []  |/ |   |
-                |  \\\\\\| / ===== \\\\\\ |   |
-                |   \\\\\\/ /     \\\\\\ \\\\\\|   |
-                |   |E/_/_|_\\\\\\_\\\\3|   |
+                |  |* */_*_\\\\\\* *|  |
+                |  |_*/(-.-)\\\\\\*_|  |
+                |  | __/\\\\\\/\\\\\\__|  |
+                |  |(   [][][]   )| |
+                | o | \\\\\\|[] |/ |   |
+                |\\\\\\| /=====\\\\\\ |   |
+                | \\\\\\/ / \\\\\\ \\\\\\|   |
+                | |E/_/_|_\\\\\\_\\\\3|  |
                 |   |    >*<    |   |
                 | <^v^> > * < <^v^> |
-                | `_`\\\\\\  \\\\\\ /  /´_´\\\\\\ |
-                | \\\\\\   /\\\\\\  *  /\\\\\\   / |
-                | //||  )   (  ||\\\\\\\\ |
-                |m/ m/mm     mm\\\\\\m \\\\\\m|
+                | `_`\\\\\\\\\\\\//´_´\\\\\\ |
+                | \\\\\\/\\\\\\* /\\\\\\   / |
+                | //||  )   ( ||\\\\\\\\|
+                |m/ m/mm    mm\\\\\\m\\m|
                 |-------------------|
                 |    The Chariot    |
                 `-------------------´
                 """,
-                "Determination, willpower, victory, and overcoming obstacles."));
+                "Determination, willpower, victory, and overcoming obstacles.",
+                "Lack of direction, loss of control, aggression, obstacles"));
+        //fertig!!
 
         cards.add(new Card("Strength", """
                 .-------------------.
@@ -317,7 +326,8 @@ public class CardDeck {
                 |     Strength      |
                 `-------------------´
                 """,
-                "Courage, inner strength, patience, and self-control."));
+                "Courage, inner strength, patience, and self-control.",
+                "Self-doubt, weakness, insecurity, suppressed emotions"));
             //fertig
         cards.add(new Card("The Hermit", """
                .-------------------.
@@ -341,7 +351,8 @@ public class CardDeck {
                |     The Hermit    |
                `------------------´
                """,
-                "Introspection, inner guidance, wisdom gained through solitude and reflection."));
+                "Introspection, inner guidance, wisdom gained through solitude and reflection.",
+                "Isolation, loneliness, withdrawal, refusing guidance"));
 
         cards.add(new Card("Wheel of Fortune", """
                 .-------------------.
@@ -355,8 +366,8 @@ public class CardDeck {
                 |   . *  \\\\\\|/  *.  |
                 |   |-----+-----|   |
                 |   . o /|\\\\\\  ^ .  |
-                |    \\\\\\  / | \\\\\\  /|
-                |     \\`.__|__.´    |
+                |   \\\\\\  / |  \\\\\\   |
+                |    \\`.__|__.´/    |
                 |                   |
                 |  _o_         _o_  |
                 | (-_-)       (-_-) |
@@ -365,7 +376,8 @@ public class CardDeck {
                 | Wheel of Fortune  |
                 `-------------------´
                 """,
-                "Change, cycles of fate, luck, and turning points beyond your control."));
+                "Change, cycles of fate, luck, and turning points beyond your control.",
+                "Bad luck, resistance to change, delays, lack of control"));
 
         //fertig
         cards.add(new Card("Justice", """
@@ -390,8 +402,9 @@ public class CardDeck {
                  |      Justice      |
                  `-------------------´
                 """,
-                "Fairness, truth, responsibility, and the consequences of your actions."));
-
+                "Fairness, truth, responsibility, and the consequences of your actions.",
+                "Dishonesty, unfairness, lack of accountability, bias"));
+//fertig!!
 
         cards.add(new Card("The Hanged Man", """
                 .-------------------.
@@ -415,7 +428,8 @@ public class CardDeck {
                 |  The Hanged Man   |
                 `-------------------´
                 """,
-                "Letting go, sacrifice, patience, and seeing things from a new perspective."));
+                "Letting go, sacrifice, patience, and seeing things from a new perspective.",
+                "Stalling, indecision, resistance to sacrifice, avoidance"));
             //fertig!!
         cards.add(new Card("Death", """
                 .-------------------.
@@ -439,7 +453,8 @@ public class CardDeck {
                 |      Death        |
                 `-------------------´
                 """,
-                "Transformation, endings that lead to new beginnings, and profound change."));
+                "Transformation, endings that lead to new beginnings, and profound change.",
+                "Fear of endings, stagnation, clinging to the past, blocked transformation"));
 
         //ferig
         cards.add(new Card("Temperance", """
@@ -464,7 +479,8 @@ public class CardDeck {
                 |    Temperance     |
                 `-------------------´
                 """,
-                "Balance, moderation, harmony, and finding the middle path."));
+                "Balance, moderation, harmony, and finding the middle path.",
+                "Imbalance, excess, lack of moderation, chaos"));
         //fertig
         cards.add(new Card("The Devil", """
                 .-------------------.
@@ -488,7 +504,8 @@ public class CardDeck {
                 |    The Devil      |
                 `-------------------´
                 """,
-                "Temptation, unhealthy attachments, addiction, and feeling trapped by desires."));
+                "Temptation, unhealthy attachments, addiction, and feeling trapped by desires.",
+                "Release, breaking free, awareness, reclaiming control"));
             //fertig
         cards.add(new Card("The Tower", """
                 .-------------------.
@@ -512,8 +529,9 @@ public class CardDeck {
                 |     The Tower     |
                 `-------------------´
                 """,
-                "Sudden change, chaos, revelation, and the collapse of false structures."));
-
+                "Sudden change, chaos, revelation, and the collapse of false structures.",
+                "Avoiding disaster, fear of change, delayed upheaval"));
+//fertig!!
 
         cards.add(new Card("The Star", """
                 .-------------------.
@@ -537,7 +555,8 @@ public class CardDeck {
                 |     The Star      |
                 `-------------------´
                 """,
-                "Hope, healing, renewal, and faith in the future."));
+                "Hope, healing, renewal, and faith in the future.",
+                "Hopelessness, lack of faith, discouragement, disconnection"));
 
                 //fertig!!
         cards.add(new Card("The Moon", """
@@ -562,7 +581,8 @@ public class CardDeck {
                 |     The Moon      |
                 `-------------------´
                 """,
-                "Illusion, uncertainty, intuition, and hidden fears coming to the surface."));
+                "Illusion, uncertainty, intuition, and hidden fears coming to the surface.",
+                "Confusion lifting, truth revealed, fear, misinterpretation"));
         // fertig!!
         cards.add(new Card("The Sun", """
                 .-------------------.
@@ -586,7 +606,8 @@ public class CardDeck {
                 |      The Sun      |
                 `-------------------´
                 """,
-                "Joy, success, vitality, and clarity after darkness."));
+                "Joy, success, vitality, and clarity after darkness.",
+                "Temporary sadness, lack of clarity, delays, low energy"));
             //fertig!!
         cards.add(new Card("Judgement", """
                 .-------------------.
@@ -610,7 +631,8 @@ public class CardDeck {
                 |     Judgement     |
                 `-------------------´
                 """,
-                "Awakening, self-reflection, accountability, and a call to a higher purpose."));
+                "Awakening, self-reflection, accountability, and a call to a higher purpose.",
+                "Self-doubt, refusal of self-reflection, fear of change"));
         //fertig!!
         cards.add(new Card("The World", """
                 .-------------------.
@@ -634,7 +656,8 @@ public class CardDeck {
                 |     The World     |
                 `-------------------´
                 """,
-                "Completion, fulfillment, achievement, and the end of a major journey."));
+                "Completion, fulfillment, achievement, and the end of a major journey.",
+                "Incompletion, delays, lack of closure, unfinished business"));
         //fertig!!
 
     }
