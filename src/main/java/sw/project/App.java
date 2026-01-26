@@ -88,7 +88,7 @@ public class App
             System.out.println("Meaning: " + card.getReversedMeaning());
         }
 
-        System.out.println("----------------------------------------------------------------\n");
+        System.out.println("---------------------------------------------------------------------------------\n");
     }
 //        for (Card card : pulledCards){
 //            System.out.println(card.getName() + " " +card.getOrientation() + "\n" + card.getImage());
