@@ -95,7 +95,6 @@ public class CardDeck {
         // Note: In a real implementation, consider loading cards from a file
         // or external resource for maintainability
 
-        //schreibt fertig, wenn die Karte fertig ist xD
         cards.add(new Card("The Fool", """
                 .-------------------.
                 |         0  *  *{  |
@@ -120,6 +119,7 @@ public class CardDeck {
                 """,
                 "A new beginning, adventure, and limitless potential.",
                 "Recklessness, fear of the unknown, poor judgment, missed opportunities"));
+
 
         // Additional cards would follow here
         // In practice, all 78 Tarot cards should be included
@@ -148,6 +148,7 @@ public class CardDeck {
                 """,
                 "Manifestation, skill, and using your talents to achieve goals.",
                 "Manipulation, deceit, untapped potential, lack of focus"));
+        //fertig!!
 
         cards.add(new Card("The High Priestess", """
                 .-------------------.
@@ -299,6 +300,7 @@ public class CardDeck {
                 "Determination, willpower, victory, and overcoming obstacles.",
                 "Lack of direction, loss of control, aggression, obstacles"));
 
+
         cards.add(new Card("Strength", """
                 .-------------------.
                 |        VIII       |
@@ -323,7 +325,7 @@ public class CardDeck {
                 """,
                 "Courage, inner strength, patience, and self-control.",
                 "Self-doubt, weakness, insecurity, suppressed emotions"));
-            //fertig
+
         cards.add(new Card("The Hermit", """
                .-------------------.
                |         IX        |
@@ -374,7 +376,7 @@ public class CardDeck {
                 "Change, cycles of fate, luck, and turning points beyond your control.",
                 "Bad luck, resistance to change, delays, lack of control"));
 
-        //fertig
+
         cards.add(new Card("Justice", """
                  .-------------------.
                  |  |      XI        |
@@ -399,7 +401,6 @@ public class CardDeck {
                 """,
                 "Fairness, truth, responsibility, and the consequences of your actions.",
                 "Dishonesty, unfairness, lack of accountability, bias"));
-//fertig!!
 
         cards.add(new Card("The Hanged Man", """
                 .-------------------.
@@ -425,7 +426,7 @@ public class CardDeck {
                 """,
                 "Letting go, sacrifice, patience, and seeing things from a new perspective.",
                 "Stalling, indecision, resistance to sacrifice, avoidance"));
-            //fertig!!
+
         cards.add(new Card("Death", """
                 .-------------------.
                 |       XIII        |
@@ -451,7 +452,7 @@ public class CardDeck {
                 "Transformation, endings that lead to new beginnings, and profound change.",
                 "Fear of endings, stagnation, clinging to the past, blocked transformation"));
 
-        //ferig
+
         cards.add(new Card("Temperance", """
                 .-------------------.
                 |        XIV        |
@@ -476,7 +477,7 @@ public class CardDeck {
                 """,
                 "Balance, moderation, harmony, and finding the middle path.",
                 "Imbalance, excess, lack of moderation, chaos"));
-        //fertig
+
         cards.add(new Card("The Devil", """
                 .-------------------.
                 |        XV         |
@@ -501,7 +502,7 @@ public class CardDeck {
                 """,
                 "Temptation, unhealthy attachments, addiction, and feeling trapped by desires.",
                 "Release, breaking free, awareness, reclaiming control"));
-            //fertig
+
         cards.add(new Card("The Tower", """
                 .-------------------.
                 |        XVI     /__|
@@ -526,7 +527,7 @@ public class CardDeck {
                 """,
                 "Sudden change, chaos, revelation, and the collapse of false structures.",
                 "Avoiding disaster, fear of change, delayed upheaval"));
-//fertig!!
+
 
         cards.add(new Card("The Star", """
                 .-------------------.
@@ -553,7 +554,7 @@ public class CardDeck {
                 "Hope, healing, renewal, and faith in the future.",
                 "Hopelessness, lack of faith, discouragement, disconnection"));
 
-                //fertig!!
+
         cards.add(new Card("The Moon", """
                 .-------------------.
                 |        XVIII      |
@@ -578,7 +579,7 @@ public class CardDeck {
                 """,
                 "Illusion, uncertainty, intuition, and hidden fears coming to the surface.",
                 "Confusion lifting, truth revealed, fear, misinterpretation"));
-        // fertig!!
+
         cards.add(new Card("The Sun", """
                 .-------------------.
                 |        XIX        |
@@ -603,7 +604,7 @@ public class CardDeck {
                 """,
                 "Joy, success, vitality, and clarity after darkness.",
                 "Temporary sadness, lack of clarity, delays, low energy"));
-            //fertig!!
+
         cards.add(new Card("Judgement", """
                 .-------------------.
                 |        XX         |
@@ -628,7 +629,7 @@ public class CardDeck {
                 """,
                 "Awakening, self-reflection, accountability, and a call to a higher purpose.",
                 "Self-doubt, refusal of self-reflection, fear of change"));
-        //fertig!!
+
         cards.add(new Card("The World", """
                 .-------------------.
                 |        XXI        |
@@ -653,7 +654,7 @@ public class CardDeck {
                 """,
                 "Completion, fulfillment, achievement, and the end of a major journey.",
                 "Incompletion, delays, lack of closure, unfinished business"));
-        //fertig!!
+
 
     }
 
