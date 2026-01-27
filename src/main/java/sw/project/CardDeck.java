@@ -120,7 +120,6 @@ public class CardDeck {
                 """,
                 "A new beginning, adventure, and limitless potential.",
                 "Recklessness, fear of the unknown, poor judgment, missed opportunities"));
-        //fertig!!
 
         // Additional cards would follow here
         // In practice, all 78 Tarot cards should be included
