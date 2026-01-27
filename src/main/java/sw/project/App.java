@@ -90,10 +90,5 @@ public class App
 
         System.out.println("----------------------------------------------------------------\n");
     }
-//        for (Card card : pulledCards){
-//            System.out.println(card.getName() + " " +card.getOrientation() + "\n" + card.getImage());
-//            System.out.println("Meaning: " + (card.getOrientation() == CardOrientation.UP ? card.getMeaning() : card.getReversedMeaning()));
-//            System.out.println("--------------------------------------------------\n");
-//        }
 
 }
