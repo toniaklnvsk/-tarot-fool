@@ -3,7 +3,7 @@
 
 ## Description
 
-arot-fool is a console-based Java application that lets you draw tarot cards from an ASCII art tarot deck and receive playful, symbolic predictions.
+Tarot-fool is a console-based Java application that lets you draw tarot cards from an ASCII art tarot deck and receive playful, symbolic predictions.
 
 The app simulates pulling cards from a tarot deck, displaying each card using ASCII art along with its orientation (upright or reversed) and an associated interpretation. Every draw is randomized, making each reading feel a little different — just like real tarot.
 
