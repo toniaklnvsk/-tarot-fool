@@ -148,7 +148,6 @@ public class CardDeck {
                 """,
                 "Manifestation, skill, and using your talents to achieve goals.",
                 "Manipulation, deceit, untapped potential, lack of focus"));
-        //fertig!!
 
         cards.add(new Card("The High Priestess", """
                 .-------------------.
@@ -174,7 +173,6 @@ public class CardDeck {
                 """,
                 "Intuition, inner wisdom, and secrets waiting to be revealed.",
                 "Blocked intuition, secrets, emotional disconnection, ignoring inner voice"));
-        //fertig!!
 
         cards.add(new Card("The Empress", """
                 .-------------------.
@@ -200,7 +198,6 @@ public class CardDeck {
                 """,
                 "Creativity, nurturing, and abundance in life.",
                 "Creative block, dependence, neglect, lack of self-care"));
-        //fertig!!
 
         cards.add(new Card("The Emperor", """
                 .-------------------.
@@ -226,7 +223,7 @@ public class CardDeck {
                 """,
                 "Structure, stability, and taking control of your life.",
                 "Abuse of power, rigidity, control issues, immaturity"));
-        //fertig!!
+
         cards.add(new Card("The Hierophant", """
                 .-------------------.
                 |         V         |
@@ -251,7 +248,7 @@ public class CardDeck {
                 """,
                 "Tradition, guidance, spiritual wisdom, and learning from a mentor.",
                 "Rebellion, breaking traditions, unconventional beliefs, restriction"));
-            //fertig!!
+
         cards.add(new Card("The Lovers", """
                 .-------------------.
                 |         VI        |
@@ -276,7 +273,7 @@ public class CardDeck {
                 """,
                 "Love, harmony, relationships, and meaningful choices.",
                 "Imbalance, misalignment, disharmony, difficult choices"));
-        //fertig!!
+
         cards.add(new Card("The Chariot", """
                 .-------------------.
                 |        VII        |
@@ -301,7 +298,6 @@ public class CardDeck {
                 """,
                 "Determination, willpower, victory, and overcoming obstacles.",
                 "Lack of direction, loss of control, aggression, obstacles"));
-        //fertig!!
 
         cards.add(new Card("Strength", """
                 .-------------------.
