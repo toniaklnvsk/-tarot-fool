@@ -3,9 +3,15 @@ package sw.project;
 import java.util.List;
 import java.util.Scanner;
 
-
+/**
+ * Main console interface for the Tarot Fool application.
+ * Handles the menu loop and prints drawn tarot cards with meanings.
+ */
 public class App 
 {
+    /**
+     * Starts the tarot reading menu and processes user input.
+     */
     public static void main( String[] args )
     {
         Scanner scanner = new Scanner(System.in);
@@ -69,12 +75,17 @@ public class App
         scanner.close();
     }
 
+    /**
+     * Prints a list of cards one by one.
+     */
     private static void printCards(List<Card> cards) {
         for (Card card : cards) {
             printSingleCard(card);
         }
     }
-
+    /**
+     * Prints one card: name, orientation, ASCII art and meaning.
+     */
     private static void printSingleCard(Card card) {
         System.out.println(card.getName() + " (" + card.getOrientation() + ")");
         System.out.println(card.getImage());
