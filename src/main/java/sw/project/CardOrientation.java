@@ -13,8 +13,6 @@ public enum CardOrientation {
     /** Reversed position, representing inverted or blocked energy. */
     DOWN;
 
-
-
     /**
      * Randomly returns the orientation of this card to either upright or reversed.
      * Each orientation has a 50% probability of being selected.
@@ -26,7 +24,7 @@ public enum CardOrientation {
      */
     public static CardOrientation getRandomOrientation(){
         Random r = new Random();
-        int orientation = r.nextInt(2); // Generates 0 or 1
+        int orientation = r.nextInt(2);
 
         if (orientation == 0) {
             return CardOrientation.UP;

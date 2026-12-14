@@ -59,17 +59,15 @@ public class CardDeck {
         List<Card> cardList = new ArrayList<>();
         Random r = new Random();
 
-        // Limit n to the actual number of available cards
         int cardsToDraw = Math.min(n, cards.size());
 
         for (int i = 0; i < cardsToDraw; i++) {
             Card randCard;
-            // Keep picking random cards until we find one not already selected
+
             do {
                 randCard = cards.get(r.nextInt(cards.size()));
             } while (cardList.contains(randCard));
 
-            // Set random orientation and add to result list
             randCard.setOrientation();
             cardList.add(randCard);
         }
@@ -92,8 +90,6 @@ public class CardDeck {
     public CardDeck() {
         cards = new ArrayList<>();
 
-        // Note: In a real implementation, consider loading cards from a file
-        // or external resource for maintainability
 
         cards.add(new Card("The Fool", """
                 .-------------------.
@@ -121,9 +117,6 @@ public class CardDeck {
                 "Recklessness, fear of the unknown, poor judgment, missed opportunities"));
 
 
-        // Additional cards would follow here
-        // In practice, all 78 Tarot cards should be included
-
         cards.add(new Card("The Magician", """
                 .-------------------.
                 |;´*\\`:´*I´; `;*:`: |
@@ -148,7 +141,7 @@ public class CardDeck {
                 """,
                 "Manifestation, skill, and using your talents to achieve goals.",
                 "Manipulation, deceit, untapped potential, lack of focus"));
-        //fertig!!
+
 
         cards.add(new Card("The High Priestess", """
                 .-------------------.
