@@ -14,7 +14,7 @@ import java.util.Random;
 
 public class Card {
 
-    /** The name of the Tarot card (e.g., "The Fool", "The Magician"). */
+    /** The name of the Tarot card (e.g., "The Fool", "The Magician") */
     private final String name;
 
     /** ASCII art representation of the card */
@@ -22,6 +22,12 @@ public class Card {
 
     /** Current orientation of the card (upright or reversed). */
     private CardOrientation cardOrientation;
+
+    /** Single meaning of the card, displayed when drawn. */
+    private final String meaning;
+
+    /** Single meaning of the card when it is reversed */
+    private final String reversedMeaning;
 
     /**
      * Constructs a new Card with the specified name and image.
@@ -32,9 +38,11 @@ public class Card {
      * @param image the ASCII art representation of the card, must not be {@code null}
      */
 
-    public Card(String name, String image) {
+    public Card(String name, String image, String meaning, String reversedMeaning) {
         this.name = name;
         this.image = image;
+        this.meaning = meaning;
+        this.reversedMeaning = reversedMeaning;
     }
 
     /**
@@ -65,28 +73,24 @@ public class Card {
         return cardOrientation;
     }
 
+
     /**
      * Randomly sets the orientation of this card to either upright or reversed.
-     * Each orientation has a 50% probability of being selected.
-     *
-     * <p>This method uses {@link Random#nextInt(int)} with a bound of 2 to
-     * generate a random integer (0 or 1), where 0 represents {@link CardOrientation#UP}
-     * and 1 represents {@link CardOrientation#DOWN}.</p>
-     *
-     * <p><b>Note:</b> If called multiple times, the orientation will be overwritten
-     * each time with a new random value.</p>
      *
      */
 
     public void setOrientation() {
-        Random r = new Random();
-        int orientation = r.nextInt(2); // Generates 0 or 1
+       cardOrientation = CardOrientation.getRandomOrientation();
 
-        if (orientation == 0) {
-            cardOrientation = CardOrientation.UP;
-        } else {
-            cardOrientation = CardOrientation.DOWN;
-        }
     }
 
+    /**Returns the meaning of the card. */
+    public String getMeaning() {
+        return meaning;
+    }
+
+    /**Returns the reversed meaning of the card. */
+    public String getReversedMeaning() {
+        return reversedMeaning;
+    }
 }

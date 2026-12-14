@@ -1,0 +1,34 @@
+Bewertung Tarot fool:
+
+Doku: 
+- gut aber warum hello world in app lol
+- keine doku für app.java
+- keine doku für tests
++ sonst sehr gut beschrieben 
++ gute readme
+
+CodeQuality:
++ sinnvolle variablennamen
++ konventionen eingehalten
++ nur nützlicher code
+
+Tests:
++ gute und sinnvolle tests
+- verschiedene arten vllt in verschiedene testdateien statt alles in einer
+
+git nutzung:
+- unausgeglichene commit anzahlen
+- nicht immer sinnvolle commit messages
++ sonst gute usage des versioning tools
++ inhalt der commits verändert kontext der commits und macht das wieder gut
+
+Funktionalität:
++ FUNKTIONIERT & ihr catcht erfolgreich alle möglichen fehler
++ gutes user erlebnis
++ sinnvolle unittests
+
+overall:
+wunderschönes projekt habt ihr gut gemacht und viel erfolg bei der Klausur, das schafft ihr!
+
+10/10 Punkten
+
