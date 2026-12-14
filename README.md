@@ -3,23 +3,21 @@
 
 ## Description
 
-Tarot-fool is a console-based Java application that lets you draw tarot cards from an ASCII art tarot deck and receive playful, symbolic predictions.
+A small Java-based console application that brings the world of tarot cards into your terminal.
 
-The app simulates pulling cards from a tarot deck, displaying each card using ASCII art along with its orientation (upright or reversed) and an associated interpretation. Every draw is randomized, making each reading feel a little different — just like real tarot.
-
-This project is designed as a fun exploration of Java fundamentals such as object-oriented design, enums, collections, and randomness, while also embracing a creative and mystical theme.
+Tarot Fool allows users to draw random tarot cards, explore their symbolic meanings, and receive playful interpretations. Each card is displayed using ASCII art and can appear in either an upright or reversed position.
 
 **✨ Features:**
 
-- ASCII art tarot card deck
-
-- Random card draws
-
-- Upright and reversed card orientations
-
-- Console-based tarot readings and interpretations
+- **ASCII Tarot Deck** - Tarot cards are displayed directly in the terminal using ASCII art.
+- **Random Card Drawing** - Each reading generates random cards from the deck.
+- **Card Orientations** - Cards can appear upright or reversed.
+- **Symbolic Interpretations** - Each card comes with an associated interpretation.
+- **Console Interface** - Simple and lightweight terminal-based interaction.
 
 ## Visuals
+
+Take a look at Tarot Fool in action:
 
 ![gif presentation](ezgif-1c1ad3755684830b.gif)
 
@@ -35,10 +33,24 @@ java -jar tarot-fool-1.0-SNAPSHOT.jar
 
 ![running example](grafik.png)
 
+## 🛠️ Technologies
+The project uses:
+
+- Java
+
+- Maven
+
+- Object-Oriented Programming
+
+- Enums and Collections
+
+- Randomization
+
+- ASCII Art
 
 ## Authors and acknowledgment
 Tonia, Petya and Mika <br>
-ASCI Art from [lawreka ascii-tarot](https://github.com/lawreka/ascii-tarot/blob/master/bin/cards.js)
+ASCII Art from [lawreka ascii-tarot](https://github.com/lawreka/ascii-tarot/blob/master/bin/cards.js)
 
 ## License
 MIT-License
